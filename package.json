@@ -1,11 +1,15 @@
 {
   "name": "@11ty/eleventy-upgrade-help",
-  "version": "3.0.2",
+  "version": "3.1.0",
   "description": "Helper plugin when upgrading your Eleventy project to a new major version.",
   "publishConfig": {
     "access": "public"
   },
   "main": ".eleventy.js",
+  "files": [
+    ".eleventy.js",
+    "src/"
+  ],
   "license": "MIT",
   "engines": {
     "node": ">=18"
@@ -18,14 +22,10 @@
     "eleventy",
     "11ty"
   ],
-  "author": {
-    "name": "Zach Leatherman",
-    "email": "zachleatherman@gmail.com",
-    "url": "https://zachleat.com/"
-  },
+  "author": "Zach Leatherman (https://zachleat.com/)",
   "repository": {
     "type": "git",
-    "url": "git://github.com/11ty/eleventy-upgrade-help.git"
+    "url": "git+https://github.com/11ty/eleventy-upgrade-help.git"
   },
   "bugs": "https://github.com/11ty/eleventy-upgrade-help/issues",
   "homepage": "https://www.11ty.dev/",
