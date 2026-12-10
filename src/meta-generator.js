@@ -1,8 +1,7 @@
 const chalk = require("kleur");
+const matchHelper = require("@11ty/posthtml-match-selector");
 
 module.exports = async function(eleventyConfig) {
-	const { default: matchHelper } = await import("posthtml-match-helper");
-
 	let htmlTemplatesMissingMetaGenerator = new Set();
 	let found = 0;
 

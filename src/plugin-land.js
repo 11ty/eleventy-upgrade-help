@@ -1,5 +1,5 @@
 const chalk = require("kleur");
-const fastglob = require("fast-glob");
+const { globSync } = require("tinyglobby");
 
 module.exports = function(eleventyConfig) {
 	let installedPlugins = {};
@@ -11,7 +11,7 @@ module.exports = function(eleventyConfig) {
 	let notFound = [];
 
 	for(let removedKey of allRemovedKeys) {
-		let foundFiles = fastglob.sync(`${eleventyConfig.directories.input}**/*.${removedKey}`, {
+		let foundFiles = globSync(`${eleventyConfig.directories.input}**/*.${removedKey}`, {
 			ignore: ["**/node_modules/**"],
 		});
 		if(foundFiles.length > 0) {
