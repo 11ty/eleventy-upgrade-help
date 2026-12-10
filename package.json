@@ -10,6 +10,9 @@
     ".eleventy.js",
     "src/"
   ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
   "license": "MIT",
   "engines": {
     "node": ">=18"
@@ -37,5 +40,8 @@
   },
   "11ty": {
     "compatibility": ">=3 <4"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
   }
 }
